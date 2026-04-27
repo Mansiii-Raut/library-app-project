@@ -1,2 +1,3 @@
 <!-- index.html -->
 <h1> Welcome to Web app</h1>
+<h2> Welcome to Header Section</h2>
